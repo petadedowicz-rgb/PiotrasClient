@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "piotrasclient",
+	"version": "${version}",
+	"name": "PiotrasClient",
+	"description": "A modern black, dark-yellow, and gold Minecraft client. HUD, modules, and a mod manager.",
+	"authors": [
+		"Piotras"
+	],
+	"license": "MIT",
+	"icon": "assets/piotrasclient/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"pl.piotras.piotrasclient.PiotrasClientClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "piotrasclient.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
